@@ -1,0 +1,64 @@
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.ipr
+*.iws
+
+### VSCode (если кто-то откроет проект) ###
+.vscode/
+
+### Java ###
+*.class
+*.log
+*.ctxt
+hs_err_pid*       # файлы с дампами JVM при ошибках
+replay_pid*       # записи Flight Recorder
+
+### Maven ###
+target/
+
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar   # jar обёртки gradle оставляем
+
+### Logs ###
+*.log
+logs/
+*.out
+
+### Spring Boot configs ###
+# дефолтные конфиги (application.yml) можно хранить,
+# а локальные/секретные — игнорим
+application-local.yml
+application-local.properties
+application-docker.yml
+application-docker.properties
+
+### Databases (Postgres, H2, SQLite, etc.) ###
+*.db
+*.sql
+*.sqlite
+*.h2.db
+*.mv.db
+
+### Docker ###
+docker-data/
+volumes/
+*.pid
+*.seed
+*.pid.lock
+
+### OS files ###
+.DS_Store
+Thumbs.db
+
+### Temp ###
+*.tmp
+*.swp
+*.swo
+
+# Env files
+.env
+.env.*
+!.env.example
