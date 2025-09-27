@@ -35,13 +35,6 @@ application-local.properties
 application-docker.yml
 application-docker.properties
 
-### Databases (Postgres, H2, SQLite, etc.) ###
-*.db
-*.sql
-*.sqlite
-*.h2.db
-*.mv.db
-
 ### Docker ###
 docker-data/
 volumes/
