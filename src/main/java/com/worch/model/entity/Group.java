@@ -16,7 +16,8 @@ import java.util.UUID;
 public class Group {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue
+    @Column(columnDefinition = "UUID")
     private UUID id;
 
     private String name;
