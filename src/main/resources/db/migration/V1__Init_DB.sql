@@ -20,7 +20,8 @@ CREATE TABLE channel
     password       VARCHAR(255),
     age_restricted BOOLEAN,
     created_at     TIMESTAMP WITH TIME ZONE,
-    updated_at     TIMESTAMP WITH TIME ZONE
+    updated_at     TIMESTAMP WITH TIME ZONE,
+    CONSTRAINT fk_channel_owner FOREIGN KEY (owner_id) REFERENCES "user" (id)
 );
 
 CREATE TABLE "group"
@@ -57,7 +58,8 @@ CREATE TABLE choice_option
     id        UUID PRIMARY KEY,
     choice_id UUID,
     text      TEXT,
-    position  INTEGER
+    position  INTEGER,
+    CONSTRAINT fk_option_choice FOREIGN KEY (choice_id) REFERENCES choice (id)
 );
 
 CREATE TABLE vote
@@ -81,7 +83,7 @@ CREATE TABLE expert_application
 
 CREATE TABLE expert_profile
 (
-    id           UUID PRIMARY KEY,
+    id           UUID PRIMARY KEY DEFAULT gen_random_uuid(),
     user_id      UUID,
     is_incognito BOOLEAN,
     price        INTEGER,
